@@ -50,15 +50,6 @@ body[data-bs-theme='dark'] .bg-light {
 	--bs-btn-border-color: var(--new-danger);
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-	font-family: 'Instrument Serif', Georgia, serif;
-}
-
 h2,
 .h2,
 h3,
@@ -535,22 +526,6 @@ img.reload {
 }
 
 /* Fonts and resources */
-
-@font-face {
-	font-family: 'Instrument Serif';
-	font-style: normal;
-	font-weight: 400;
-	font-display: swap;
-	src: url('fonts/InstrumentSerif-Regular.woff2') format('woff2');
-}
-
-@font-face {
-	font-family: 'Instrument Serif';
-	font-style: italic;
-	font-weight: 400;
-	font-display: swap;
-	src: url('fonts/InstrumentSerif-Italic.woff2') format('woff2');
-}
 
 @font-face {
 	font-family: 'Niconne';
